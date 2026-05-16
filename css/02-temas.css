@@ -1,0 +1,112 @@
+/* ============================================================
+   02-TEMAS.CSS — 5 PALETAS DE CORES
+   Aplicadas via classe no <body>: tema-elegante, tema-romantico,
+   tema-confianca, tema-energia, tema-natural
+   ============================================================ */
+
+
+/* ============================================================
+   PALETA 1: ELEGANTE
+   Luxo, joalharia, advocacia, alta gama
+   ============================================================ */
+.tema-elegante {
+    --bg: #FAFAF8;              /* Fundo off-white */
+    --bg-alt: #F0EFEA;          /* Fundo alternativo creme */
+    --primary: #1A1A1A;         /* Preto suave (botões principais) */
+    --primary-hover: #000000;
+    --accent: #C9A961;          /* Dourado */
+    --accent-soft: #E8DCC0;     /* Dourado claro */
+    --text: #1A1A1A;
+    --text-soft: #5C5C5C;
+    --border: #E5E3DD;
+    --white: #FFFFFF;
+    --gradient: linear-gradient(135deg, #1A1A1A 0%, #3D3D3D 100%);
+}
+
+
+/* ============================================================
+   PALETA 2: ROMÂNTICO
+   Floricultura, beleza, casamentos, decoração
+   ============================================================ */
+.tema-romantico {
+    --bg: #FAF6F1;
+    --bg-alt: #F2E9E0;
+    --primary: #B07B7B;         /* Rosa empoeirado */
+    --primary-hover: #8E5F5F;
+    --accent: #B07B7B;
+    --accent-soft: #F4E3E3;
+    --text: #3D2E2A;
+    --text-soft: #6B564F;
+    --border: #E8DDD2;
+    --white: #FFFFFF;
+    --gradient: linear-gradient(135deg, #D4A5A5 0%, #C9A961 100%);
+}
+
+
+/* ============================================================
+   PALETA 3: CONFIANÇA
+   Saúde, finanças, tecnologia, consultoria
+   ============================================================ */
+.tema-confianca {
+    --bg: #F7F9FC;
+    --bg-alt: #EAEFF5;
+    --primary: #1E3A5F;         /* Azul-marinho */
+    --primary-hover: #0F2540;
+    --accent: #2D6CDF;          /* Azul brilhante */
+    --accent-soft: #DCE9FA;
+    --text: #0F2540;
+    --text-soft: #56708F;
+    --border: #DDE5EF;
+    --white: #FFFFFF;
+    --gradient: linear-gradient(135deg, #1E3A5F 0%, #2D6CDF 100%);
+}
+
+
+/* ============================================================
+   PALETA 4: ENERGIA
+   Fitness, marketing, eventos, startups
+   ============================================================ */
+.tema-energia {
+    --bg: #FFFAF5;
+    --bg-alt: #FFF0E0;
+    --primary: #1A1A1A;
+    --primary-hover: #000000;
+    --accent: #FF6B2C;          /* Laranja vibrante */
+    --accent-soft: #FFE0CC;
+    --text: #1A1A1A;
+    --text-soft: #5C5C5C;
+    --border: #FFE5D0;
+    --white: #FFFFFF;
+    --gradient: linear-gradient(135deg, #FF6B2C 0%, #FF3B7C 100%);
+}
+
+
+/* ============================================================
+   PALETA 5: NATURAL
+   Orgânicos, bem-estar, sustentabilidade, jardinagem
+   ============================================================ */
+.tema-natural {
+    --bg: #F8F6F0;
+    --bg-alt: #ECE8DC;
+    --primary: #4A6741;         /* Verde profundo */
+    --primary-hover: #2F4A28;
+    --accent: #7A9966;          /* Verde-oliva */
+    --accent-soft: #D8E2CC;
+    --text: #2C3A26;
+    --text-soft: #5E6C56;
+    --border: #DDD8C6;
+    --white: #FFFFFF;
+    --gradient: linear-gradient(135deg, #4A6741 0%, #A8A878 100%);
+}
+
+
+/* ============================================================
+   CORES UNIVERSAIS (não mudam com tema)
+   ============================================================ */
+:root {
+    --whatsapp: #25D366;
+    --whatsapp-dark: #128C7E;
+    --star: #FFD700;
+    --success: #10B981;
+    --error: #EF4444;
+}

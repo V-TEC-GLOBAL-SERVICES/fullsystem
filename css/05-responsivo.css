@@ -1,0 +1,191 @@
+/* ============================================================
+   05-RESPONSIVO.CSS — ADAPTAÇÕES PARA TABLET E MOBILE
+   Carrega POR ÚLTIMO para sobrescrever quando necessário
+   ============================================================ */
+
+
+/* ============================================================
+   TABLETS E ECRÃS MÉDIOS (até 968px)
+   ============================================================ */
+@media (max-width: 968px) {
+
+    .hero__inner,
+    .about__inner {
+        grid-template-columns: 1fr;
+        gap: var(--gap-lg);
+    }
+
+    .hero__visual,
+    .about__image {
+        max-width: 450px;
+        margin: 0 auto;
+    }
+
+    .trust__grid,
+    .stats__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats__item strong {
+        font-size: 2.4rem;
+    }
+
+    .testimonials__grid,
+    .steps,
+    .areas__grid,
+    .plans__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan--featured {
+        transform: none;
+    }
+
+    .gallery__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer__grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-form {
+        padding: 32px 24px;
+    }
+}
+
+
+/* ============================================================
+   MOBILE (até 640px)
+   ============================================================ */
+@media (max-width: 640px) {
+
+    /* Menu vira hambúrguer */
+    .nav {
+        position: fixed;
+        top: 80px; right: 0;
+        flex-direction: column;
+        background: var(--bg);
+        padding: 30px;
+        width: 250px;
+        height: calc(100vh - 80px);
+        box-shadow: var(--shadow-lg);
+        transform: translateX(100%);
+        transition: transform var(--t);
+    }
+
+    .nav.active {
+        transform: translateX(0);
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* Hero compacto */
+    .hero {
+        padding: 120px 0 60px;
+    }
+
+    .hero__badge {
+        bottom: -16px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 14px 22px;
+    }
+
+    .hero__badge strong {
+        font-size: 1.5rem;
+    }
+
+    /* Secções com padding menor */
+    .section {
+        padding: 60px 0;
+    }
+
+    .section-header {
+        margin-bottom: 40px;
+    }
+
+    /* Grids viram coluna única */
+    .trust__grid,
+    .stats__grid,
+    .gallery__grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Em duas colunas em telemóveis maiores */
+    @media (min-width: 420px) {
+        .trust__grid,
+        .stats__grid,
+        .gallery__grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    .footer__grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Botão flutuante menor */
+    .float-whatsapp {
+        width: 54px;
+        height: 54px;
+        bottom: 16px;
+        right: 16px;
+    }
+
+    /* Toast adapta-se */
+    .toast {
+        right: 16px;
+        left: 16px;
+        max-width: none;
+    }
+
+    /* CTA fica em coluna */
+    .hero__actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero__actions .btn {
+        width: 100%;
+    }
+
+    /* Formulário e cards com padding menor */
+    .testimonial,
+    .area,
+    .plan,
+    .step {
+        padding: 24px;
+    }
+
+    /* Logos parceiros mais juntos */
+    .partners__grid {
+        gap: 30px;
+    }
+
+    .partners__logo {
+        height: 35px;
+    }
+}
+
+
+/* ============================================================
+   ECRÃS MUITO PEQUENOS (até 380px)
+   ============================================================ */
+@media (max-width: 380px) {
+
+    .container {
+        padding: 0 16px;
+    }
+
+    .hero__title {
+        font-size: 2.2rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+}

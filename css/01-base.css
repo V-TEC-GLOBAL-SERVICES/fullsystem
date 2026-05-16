@@ -1,0 +1,151 @@
+/* ============================================================
+   01-BASE.CSS — RESET, VARIÁVEIS GLOBAIS, TIPOGRAFIA
+   Este ficheiro carrega PRIMEIRO. Define os fundamentos.
+   ============================================================ */
+
+
+/* ============================================================
+   VARIÁVEIS GLOBAIS NÃO-CROMÁTICAS
+   (As cores ficam em 02-temas.css)
+   ============================================================ */
+:root {
+    --container: 1200px;
+    --gap-xs: 8px;
+    --gap-sm: 16px;
+    --gap-md: 24px;
+    --gap-lg: 40px;
+    --gap-xl: 80px;
+
+    --radius-sm: 8px;
+    --radius: 12px;
+    --radius-lg: 24px;
+    --radius-full: 999px;
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.12);
+    
+
+    --t-fast: 0.2s ease;
+    --t: 0.3s ease;
+    --t-slow: 0.6s ease;
+}
+
+
+/* ============================================================
+   RESET MODERNO
+   ============================================================ */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+input, textarea, select { font-family: inherit; font-size: inherit; }
+ul, ol { list-style: none; }
+
+
+/* ============================================================
+   CONTAINER PADRÃO
+   ============================================================ */
+.container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+
+/* ============================================================
+   COMBINAÇÕES DE FONTES — escolhidas via classe no <body>
+   ============================================================ */
+.fontes-classica {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Manrope', system-ui, sans-serif;
+}
+
+.fontes-moderna {
+    --font-display: 'Space Grotesk', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+}
+
+.fontes-descontraida {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+
+/* ============================================================
+   TIPOGRAFIA DE SECÇÕES
+   ============================================================ */
+.section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--text);
+    margin-bottom: var(--gap-sm);
+}
+
+.section-title em {
+    font-style: italic;
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.section-subtitle {
+    font-size: 1.05rem;
+    color: var(--text-soft);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: var(--gap-sm);
+    font-weight: 600;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+
+/* ============================================================
+   UTILITÁRIOS E SECÇÕES PADRÃO
+   ============================================================ */
+.text-center { text-align: center; }
+.hidden { display: none !important; }
+.no-scroll { overflow: hidden; }
+
+.section { padding: 100px 0; }
+.section--compact { padding: 60px 0; }
+.section--alt { background: var(--bg-alt); }
